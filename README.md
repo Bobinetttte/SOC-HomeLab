@@ -1,0 +1,10 @@
+# SOC-HomeLab
+In this repository, we will explore the documentation about my Soc home that include :
+
+- A Windows 11 computer
+- An Ubuntu computer
+- A Raspberry used for watching movies
+- An eld Mac Mini as an AI server
+- The SIEM server on Ubuntu with Wazuh
+
+
