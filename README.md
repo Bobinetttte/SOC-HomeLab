@@ -9,4 +9,4 @@ In this repository, we will explore the documentation about my Soc home that inc
 
 There is the network diagram in my bedroom about the SIEM :
 
-![Network digram](/img/network-diagram-soc.drawio)
+![Network digram](/img/network-diagram-soc.png)
