@@ -1,4 +1,5 @@
 # SOC-HomeLab
+#### All this is made without AI
 In this repository, we will explore the documentation about my Soc home that include :
 
 - A Windows 11 computer
