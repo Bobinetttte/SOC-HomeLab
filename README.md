@@ -7,4 +7,6 @@ In this repository, we will explore the documentation about my Soc home that inc
 - An eld Mac Mini as an AI server
 - The SIEM server on Ubuntu with Wazuh
 
+There is the network diagram in my bedroom about the SIEM :
 
+![Network digram](/img/network-diagram-soc.drawio)
