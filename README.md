@@ -2,7 +2,7 @@
 #### All this is made without AI
 In this repository, we will explore the documentation about my Soc home that include :
 
-- A Windows 11 computer
+- A [Windows 11 computer](/win11.md)
 - An Ubuntu computer
 - A Raspberry used for watching movies
 - An eld Mac Mini as an AI server
