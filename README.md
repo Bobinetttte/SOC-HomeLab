@@ -4,7 +4,7 @@ In this repository, we will explore the documentation about my Soc home that inc
 
 - A [Windows 11 computer](/win11.md)
 - An Ubuntu computer
-- A Raspberry used for watching movies
+- A [Raspberry Pi](/pi.md) used for watching movies
 - An eld Mac Mini as an AI server
 - The SIEM server on Ubuntu with Wazuh
 
